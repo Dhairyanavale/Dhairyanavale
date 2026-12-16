@@ -57,20 +57,6 @@
 
 </div>
 
----
-
-### `💾 // FEATURED_PROJECTS`
-
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| 🌦️ **[Live Weather App](https://github.com/Dhairyanavale/Weather-app-with-live-OpenWeather-API)** | Fetches real-time city forecasts via OpenWeatherMap API with `.gitignore` key protection and error handling. | Python, REST API, JSON |
-| 💰 **[Personal Expense Tracker](https://github.com/Dhairyanavale/Personal-Expenses-Tracker-with-CSV)** | Tracks, reads, and audits expenses persistently in CSV files. | Python, CSV, File I/O |
-| 🕷️ **[Headlines & Quotes Scraper](https://github.com/Dhairyanavale/quotes-scraper)** | Collects quotes and exports structured output into `.json` and `.txt` files. | Python, Scraping, JSON |
-| 🔢 **[Number Guessing & Word Counter](https://github.com/Dhairyanavale/Number-Guessing-Game-Word-Counter)** | Interactive CLI game and text/word-frequency counter with input validation. | Python, CLI Logic |
-| 🧮 **[Calculator & Unit Converter](https://github.com/Dhairyanavale/Basic-Calculator)** | Modular calculator and unit converter built with reusable Python functions. | Python, Functions |
-
----
-
 ### `📡 // GITHUB_STATS`
 
 <div align="center">
