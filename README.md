@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=700&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=DHAIRYA+NAVALE;PYTHON+%2F%2F+DATA+%2F%2F+APIs+%26+WEB3"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=500&size=23&duration=2400&pause=800&color=F472B6&center=true&vCenter=true&width=760&lines=PYTHON+INTERN+(5%2F5+BUILDS);%3E_BUILDING+SCRIPTS%2C+APIs%2C+DATA+PIPELINES+%26+WEB3" alt="Retro Subtext Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&weight=500&size=23&duration=1&pause=1000&color=F472B6&center=true&vCenter=true&width=760&lines=BUILDING+SCRIPTS%2C+APIs%2C+DATA+PIPELINES+%26+WEB3" alt="Retro Subtext Typing" />
 
 </div>
 
